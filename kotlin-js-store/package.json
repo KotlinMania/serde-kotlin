@@ -2,10 +2,6 @@
   "name": "kotlin-js-store",
   "private": true,
   "dependencies": {
-      "webpack": "5.112.0"
-  },
-  "resolutions": {
-    "ws": "8.21.0",
-    "tmp": "0.2.7"
+    "webpack": "5.113.0"
   }
 }

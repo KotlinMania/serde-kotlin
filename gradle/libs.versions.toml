@@ -2,10 +2,10 @@
 btree = "0.2.4"
 collectionsImmutable = "0.5.2"
 datetime = "0.8.0"
-serialization = "1.11.0"
+serialization = "1.13.0"
 coroutines = "1.11.0"
 kotlin = "2.4.21"
-androidKmp = "9.4.1"
+androidKmp = "9.5.3"
 detekt = "2.0.0-alpha.6"
 ktlint = "14.2.0"
 ktlintEngine = "1.8.0"
@@ -21,6 +21,7 @@ dokka = "2.2.0"
 animalsniffer = "2.0.1"
 kover = "0.9.9"
 androidxTestRunner = "1.7.0"
+rustLang = "0.3.2"
 
 [plugins]
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
@@ -54,6 +55,7 @@ proc-macro2-kotlin = { module = "io.github.kotlinmania:proc-macro2-kotlin", vers
 num-traits-kotlin = { module = "io.github.kotlinmania:num-traits-kotlin", version.ref = "numTraits" }
 serde-test-kotlin = { module = "io.github.kotlinmania:serde-test-kotlin", version.ref = "serdeTest" }
 androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+rust-lang-kotlin = { module = "io.github.kotlinmania:rust-lang-kotlin", version.ref = "rustLang" }
 
 [bundles]
 serde-commonMain = [
@@ -68,3 +70,6 @@ serde-commonTest = [
 ]
 
 serde-commonMainApi = ["proc-macro2-kotlin"]
+rust-lang-commonMain = [
+  "rust-lang-kotlin",
+]
